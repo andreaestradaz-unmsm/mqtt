@@ -1,0 +1,895 @@
+[2026-06-03 15:10:47] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:47] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:10:48] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:48] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:50] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:50] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:10:50] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:51] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:10:53] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:53] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:53] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:53] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:53] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:54] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:54] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:55] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:55] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:56] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:10:56] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:10:56] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:10:56] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:10:57] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:10:57] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:10:58] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:58] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:59] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:59] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:59] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:10:59] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:00] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:00] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:01] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:01] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:01] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:11:01] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:11:03] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:03] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:03] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:03] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:04] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:04] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:04] JSON Invalido en unmsm/callao/camara/camara_02/telemetria: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+[2026-06-03 15:11:04] JSON Invalido en unmsm/callao/camara/camara_02/telemetria: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+[2026-06-03 15:11:06] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:06] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:06] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:06] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:06] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:06] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:07] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:07] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:08] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:08] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:09] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:09] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:10] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:10] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:10] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:10] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:10] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:11] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:12] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:12] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:13] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:13] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:13] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:13] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:14] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:14] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:15] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:15] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:16] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:16] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:16] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:17] JSON Invalido en unmsm/callao/camara/camara_02/telemetria: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+[2026-06-03 15:11:17] JSON Invalido en unmsm/callao/camara/camara_02/telemetria: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+[2026-06-03 15:11:17] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:11:17] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:11:19] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:19] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:19] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:19] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:20] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:20] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:20] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:20] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:22] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:22] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:22] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:22] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:23] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:23] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:23] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:23] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:24] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:24] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:25] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:25] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:26] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:26] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:26] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:26] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:26] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:26] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:28] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:28] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:28] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:28] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:29] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:29] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:30] JSON Invalido en unmsm/callao/camara/camara_02/telemetria: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+[2026-06-03 15:11:30] JSON Invalido en unmsm/callao/camara/camara_02/telemetria: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+[2026-06-03 15:11:31] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:31] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:32] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:32] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:32] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:32] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:33] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:11:33] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:11:33] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:33] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:35] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:35] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:35] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:35] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:36] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:36] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:36] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:36] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:37] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:37] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:38] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:38] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:39] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:39] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:39] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:39] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:39] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:39] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:41] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:41] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:42] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:42] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+[2026-06-03 15:11:42] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:42] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:43] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='CORRUPTO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:11:43] Violación de integridad de Pydantic en unmsm/callao/camara/camara_02/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=505, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='CORRUPTO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:11:43] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:43] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:44] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:44] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:45] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:45] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:45] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:45] Violación de integridad de Pydantic en unmsm/callao/camara/102/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=102, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:46] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:46] Violación de integridad de Pydantic en unmsm/callao/camara/camara_01/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=404, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:46] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:46] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:46] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:46] Violación de integridad de Pydantic en unmsm/callao/camara/1/telemetria:
+1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+[2026-06-03 15:11:48] Violación de integridad de Pydantic en unmsm/callao/camara/101/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=101, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+[2026-06-03 15:11:48] Violación de integridad de Pydantic en unmsm/callao/camara/2/telemetria:
+2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid string [type=string_type, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
